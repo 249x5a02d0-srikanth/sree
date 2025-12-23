@@ -1,0 +1,68 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+
+body {
+  background: linear-gradient(to bottom, #ffd1dc, #ffe6f0);
+  color:#800040;
+  text-align:center;
+  overflow:hidden;
+}
+
+/* Countdown */
+#countdownPage {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+#timer {
+  display:flex;
+  gap:20px;
+  margin-top:20px;
+}
+
+#timer span {
+  background:#ffb6c1;
+  padding:15px;
+  border-radius:15px;
+  width:80px;
+}
+
+#timer b { font-size:24px; }
+
+/* Birthday */
+.hero h1 { font-size:40px; }
+.hero h2 {
+  font-family:'Great Vibes', cursive;
+  font-size:70px;
+  color:#ff4f8b;
+}
+
+.swan {
+  font-size:80px;
+  animation:float 3s infinite;
+}
+
+.message {
+  background:rgba(255,255,255,0.6);
+  margin:30px;
+  padding:30px;
+  border-radius:20px;
+}
+
+.from { display:block; margin-top:15px; font-weight:bold; }
+
+#revealBtn {
+  background:#ff4f8b;
+  color:white;
+  border:none;
+  padding:15px 25px;
+  border-radius:30px;
+}
+
+#secretMsg { display:none; margin-top:20px; }
+
+@keyframes float {
+  50% { transform:translateY(-15px); }
+}
